@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+NSL_KDD_Train.csv
+NSL_KDD_Test.csv
+.DS_Store
